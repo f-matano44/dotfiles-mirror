@@ -28,10 +28,9 @@
     },
     "editor.detectIndentation": true,
     "editor.dragAndDrop": false,
-    "editor.fontFamily": "'JetBrains Mono', 'TakaoExGothic', monospace",
-    "editor.fontLigatures": true,
+    "editor.fontFamily": "'Intel One Mono', 'TakaoExGothic', monospace",
+    "editor.fontLigatures": "'ss01'", // -> ligatures test
     "editor.fontSize": 15,
-    "editor.fontWeight": "bold",
     "editor.formatOnSave": true,
     "editor.guides.bracketPairs": true,
     "editor.inlayHints.enabled": "off",
@@ -99,7 +98,6 @@
     "terminal.integrated.defaultProfile.osx": "fish",
     "terminal.integrated.enableVisualBell": true,
     "terminal.integrated.fontSize": 14,
-    "terminal.integrated.fontWeight": "bold",
     "terminal.integrated.initialHint": false,
     "terminal.integrated.profiles.linux": {
         "sh": {
