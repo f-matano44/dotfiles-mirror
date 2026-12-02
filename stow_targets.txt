@@ -1,4 +1,5 @@
 codex
 fish
+fonts
 git
 xfce
