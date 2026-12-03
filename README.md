@@ -1,6 +1,6 @@
 # Dotfiles
 
-I mainly use this repo on macOS and Linux Mint.
+I mainly use this repo on *nix.
 
 ## My environment
 
@@ -8,7 +8,7 @@ I mainly use this repo on macOS and Linux Mint.
 * Terminal (Linux): xfce4-terminal
 * Shell: fish
 * Editor: VSCodium + Codex
-* Python management: uv + ruff + mypy
+* Python management: uv + ruff + ty
 * Java management: Gradle
 
 ## Setup
@@ -24,7 +24,7 @@ bash setup_codium.bash
 
 #### Desktop
 
-On Ubuntu 20.04–24.04, add the PPA first:
+On Ubuntu 20.04--24.04, add the PPA first:
 
 ```sh
 sudo add-apt-repository ppa:keyd-team/ppa
@@ -35,19 +35,6 @@ sudo apt update
 sudo apt install keyd
 sudo install -Dm644 keyd/default.conf /etc/keyd/default.conf
 sudo systemctl enable --now keyd
-```
-
-#### MouseComputer G4I7U01BKABA laptop
-
-Install the model-specific udev configuration instead of using `keyd`.
-
-```sh
-sudo install -Dm644 \
-  udev/90-mousecomputer-g4i7u01bkaba-keyboard.hwdb \
-  /etc/udev/hwdb.d/90-mousecomputer-g4i7u01bkaba-keyboard.hwdb
-sudo systemd-hwdb update
-sudo udevadm trigger --subsystem-match=input --action=change
-sudo systemctl disable --now keyd
 ```
 
 ## Third-party notices
