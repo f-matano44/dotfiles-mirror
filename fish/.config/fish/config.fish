@@ -53,6 +53,7 @@ set -e UV_EXCLUDE_NEWER
 set -e UV_DEFAULT_INDEX
 set -gx MPLBACKEND qtagg
 set -gx PIP_REQUIRE_VIRTUALENV true
+set -gx RUFF_CACHE_DIR "$HOME/.cache/ruff"
 set -gx UV_VENV_CLEAR true
 abbr upython "uv run python3"
 abbr ustreamlit "uv run streamlit"
