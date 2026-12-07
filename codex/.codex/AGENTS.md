@@ -31,3 +31,13 @@
 私の環境では mypy による型チェックを導入しているため、型アノテーションを積極的につけてください。
 編集後は ruff/ty による静的確認をしてください。
 依存関係は uv で管理しているので、依存関係にないライブラリが必要な場合は追加してください。
+
+## Codex のコミット名義
+
+Codex が新規コミットを作成するときは、author と committer の両方に `Codex <codex@email.is.invalid>` を使う。名義はコミットコマンドにだけ適用し、ユーザーやリポジトリの Git 設定は変更しない。
+
+```sh
+GIT_AUTHOR_NAME=Codex GIT_AUTHOR_EMAIL=codex@email.is.invalid \
+GIT_COMMITTER_NAME=Codex GIT_COMMITTER_EMAIL=codex@email.is.invalid \
+git commit -m "コミットメッセージ"
+```
