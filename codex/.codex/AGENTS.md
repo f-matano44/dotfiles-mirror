@@ -34,10 +34,9 @@
 
 ## Codex のコミット名義
 
-Codex が新規コミットを作成するときは、author と committer の両方に `Codex <codex@email.is.invalid>` を使う。名義はコミットコマンドにだけ適用し、ユーザーやリポジトリの Git 設定は変更しない。
+Codex が新規コミットを作成するときは、author に `Codex <codex@email.is.invalid>` を指定する。committer には、ローカルでは既存の Git 設定による名義を、GitLab API 経由では認証アカウントの名義を使う。author の指定はコミット時にだけ適用し、ユーザーやリポジトリの Git 設定は変更しない。
 
 ```sh
 GIT_AUTHOR_NAME=Codex GIT_AUTHOR_EMAIL=codex@email.is.invalid \
-GIT_COMMITTER_NAME=Codex GIT_COMMITTER_EMAIL=codex@email.is.invalid \
 git commit -m "コミットメッセージ"
 ```
