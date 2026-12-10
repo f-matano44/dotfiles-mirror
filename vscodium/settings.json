@@ -10,8 +10,7 @@
         "editor.wrappingIndent": "same"
     },
     "[python]": {
-        "editor.defaultFormatter": "charliermarsh.ruff",
-        "editor.semanticHighlighting.enabled": false
+        "editor.defaultFormatter": "charliermarsh.ruff"
     },
     "breadcrumbs.enabled": false,
     "chat.disableAIFeatures": true,
@@ -81,11 +80,7 @@
     "latex-workshop.latex.outDir": "build",
     "latex-workshop.latex.recipe.default": "latexmk (latexmkrc)",
     "livePreview.openPreviewTarget": "External Browser",
-    "mypy-type-checker.args": [
-        "--cache-dir=${userHome}/.cache/mypy/${workspaceFolder}"
-    ],
-    "mypy-type-checker.showNotifications": "always",
-    "python.languageServer": "Jedi",
+    "python.languageServer": "None",
     "python.terminal.activateEnvironment": false,
     "python.terminal.shellIntegration.enabled": false,
     "redhat.telemetry.enabled": true,
