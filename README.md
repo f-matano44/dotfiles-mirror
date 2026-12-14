@@ -4,10 +4,11 @@ I mainly use this repo on *nix.
 
 ## My environment
 
-* Terminal (macOS): Terminal.app
-* Terminal (Linux): xfce4-terminal
+* Terminal Emulator
+  * `macOS`: Terminal.app
+  * `Linux`: xfce4-terminal
 * Shell: fish
-* Editor: VSCodium + Codex
+* Editor: VSCodium with Codex
 * Python management: uv + ruff + ty
 * Java management: Gradle
 
