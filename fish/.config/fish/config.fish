@@ -18,9 +18,6 @@ switch (uname)
             set -gx HOMEBREW_NO_ENV_HINTS true
         end
 
-        # uutils
-        fish_add_path /opt/homebrew/opt/uutils-findutils/libexec/uubin
-
         # Java
         set -gx JAVA_HOME "/opt/homebrew/opt/openjdk/libexec/openjdk.jdk/Contents/Home"
         fish_add_path "$JAVA_HOME/bin"

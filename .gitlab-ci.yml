@@ -9,4 +9,4 @@ lint:
   script:
     - apk add stow
     - shellcheck setup_codium.bash
-    - xargs -a stow_targets.txt stow -nv
+    - xargs stow -nv < stow_targets.txt

@@ -14,10 +14,10 @@ I mainly use this repo on *nix.
 
 ## Setup
 
-Requires GNU Stow and GNU findutils.
+Requires GNU Stow.
 
 ```sh
-xargs -a stow_targets.txt stow
+xargs stow < stow_targets.txt
 bash setup_codium.bash
 ```
 
