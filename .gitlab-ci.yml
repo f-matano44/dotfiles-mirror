@@ -1,5 +1,4 @@
-# https://hub.docker.com/r/pipelinecomponents/shellcheck
-image: registry.gitlab.com/pipeline-components/shellcheck:latest
+image: debian:stable-slim
 
 stages:
   - lint
@@ -7,6 +6,7 @@ stages:
 lint:
   stage: lint
   script:
-    - apk add stow
+    - apt-get update
+    - apt-get install -y --no-install-recommends shellcheck stow
     - shellcheck setup_codium.bash
     - xargs stow -nv < stow_targets.txt
