@@ -19,7 +19,6 @@ switch (uname)
         end
 
         # uutils
-        fish_add_path /opt/homebrew/opt/uutils-coreutils/libexec/uubin
         fish_add_path /opt/homebrew/opt/uutils-findutils/libexec/uubin
 
         # Java
