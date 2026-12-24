@@ -21,7 +21,6 @@ switch (uname)
         # Java
         set -gx JAVA_HOME "/opt/homebrew/opt/openjdk/libexec/openjdk.jdk/Contents/Home"
         fish_add_path "$JAVA_HOME/bin"
-        # set -gx CPPFLAGS "-I$JAVA_HOME/include"
 
         # eza
         type -q eza; and alias ls "eza --group-directories-first"
@@ -61,12 +60,8 @@ abbr ustreamlit "uv run streamlit"
 # Qt
 set -gx QT_LOGGING_RULES "qt.qpa.wayland.textinput.warning=false"
 
-if status is-interactive
-    # Podman
-    set -gx PODMAN_COMPOSE_WARNING_LOGS 0
+# Podman
+set -gx PODMAN_COMPOSE_WARNING_LOGS 0
 
-    # Direnv
-    if type -q direnv
-        direnv hook fish | source
-    end
-end
+# Direnv
+type -q direnv; and direnv hook fish | source
