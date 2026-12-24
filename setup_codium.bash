@@ -6,9 +6,8 @@ DOTFILES=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 
 # make backup folder
 TIMESTAMP=$(date +%Y%m%dT%H%M%S)
-RANDOM_ID=$(printf "%08d" "$(fish -c 'random 0 99999999')")
-BACKUP_FOLDER="$DOTFILES"/.backup/"$TIMESTAMP"_"$RANDOM_ID"
-mkdir -p "$BACKUP_FOLDER"
+mkdir -p "$DOTFILES/.backup"
+BACKUP_FOLDER=$(mktemp -d "$DOTFILES/.backup/${TIMESTAMP}_XXXXXXXX")
 
 
 # merge old backup folder
