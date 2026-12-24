@@ -15,7 +15,7 @@ switch (uname)
         # Homebrew
         if test -x /opt/homebrew/bin/brew
             eval (/opt/homebrew/bin/brew shellenv)
-            set -gx HOMEBREW_NO_ENV_HINTS true
+            set -gx HOMEBREW_NO_ENV_HINTS 1
         end
 
         # Java
@@ -25,6 +25,10 @@ switch (uname)
 
         # eza
         type -q eza; and alias ls "eza --group-directories-first"
+
+        # zip
+        fish_add_path /opt/homebrew/opt/zip/bin
+        set -gx ZIPOPT '--unicode=UTF8 --strip-extra --exclude .DS_Store */.DS_Store ._* */._* __MACOSX/* */__MACOSX/* @'
 
     case Linux
         # Gradle
@@ -48,9 +52,9 @@ set -e UV_PYTHON
 set -e UV_EXCLUDE_NEWER
 set -e UV_DEFAULT_INDEX
 set -gx MPLBACKEND qtagg
-set -gx PIP_REQUIRE_VIRTUALENV true
+set -gx PIP_REQUIRE_VIRTUALENV 1
 set -gx RUFF_CACHE_DIR "$HOME/.cache/ruff"
-set -gx UV_VENV_CLEAR true
+set -gx UV_VENV_CLEAR 1
 abbr upython "uv run python3"
 abbr ustreamlit "uv run streamlit"
 

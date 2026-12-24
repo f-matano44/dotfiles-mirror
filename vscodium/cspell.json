@@ -21,6 +21,7 @@
         "checkstyle",
         "CHUGOKU",
         "Cliping",
+        "COPYFILE",
         "coreutils",
         "CPPFLAGS",
         "cuda",
@@ -168,6 +169,7 @@
         "ylim",
         "yxlllc",
         "zcvf",
+        "ZIPOPT",
         "ZUNDAMON",
         "zxvf"
     ]
