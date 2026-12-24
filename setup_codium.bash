@@ -39,6 +39,9 @@ fi
 
 
 # Set Symbolic link
+mkdir -p "$(dirname "$SETTINGS_DEST")"
+mkdir -p "$(dirname "$CSPELL_DEST")"
+
 if [ -e "$SETTINGS_DEST" ] || [ -L "$SETTINGS_DEST" ]; then
     mv "$SETTINGS_DEST" "$BACKUP_FOLDER"/codium_config.json
 fi
