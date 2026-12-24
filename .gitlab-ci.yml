@@ -7,6 +7,7 @@ lint:
   stage: lint
   script:
     - apt-get update
-    - apt-get install -y --no-install-recommends shellcheck stow
+    - apt-get install -y --no-install-recommends shellcheck stow fish
     - shellcheck setup_codium.bash
+    - find fish -type f -name '*.fish' -exec sh -c 'for f do fish -n "$f" || exit 1; done' sh {} +
     - xargs stow -nv < stow_targets.txt
