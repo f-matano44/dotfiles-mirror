@@ -62,13 +62,10 @@ abbr ustreamlit "uv run streamlit"
 set -gx QT_LOGGING_RULES "qt.qpa.wayland.textinput.warning=false"
 
 if status is-interactive
-    # Docker -> Podman
-    if type -q podman
-        alias docker podman
-        set -gx PODMAN_COMPOSE_WARNING_LOGS false
-    end
+    # Podman
+    set -gx PODMAN_COMPOSE_WARNING_LOGS 0
 
-    # Load dot-envrc
+    # Direnv
     if type -q direnv
         direnv hook fish | source
     end
