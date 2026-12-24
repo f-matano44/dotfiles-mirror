@@ -1,14 +1,8 @@
-# Commands to run in interactive sessions can go here
-if status is-interactive
-    # login greeting
-    set fish_greeting (test (uname) = "Darwin";
-        and printf "";  # for MacOS
-        or printf "Last login: %s" (get_last_login)  # for Linux
-    )
-end
-
-# User's binary
-fish_add_path "$HOME/.local/bin"
+# login greeting
+set fish_greeting (test (uname) = "Darwin";
+    and printf "";  # for MacOS
+    or printf "Last login: %s" (get_last_login)  # for Linux
+)
 
 switch (uname)
     case Darwin
@@ -42,6 +36,9 @@ switch (uname)
         # Stackchan
         abbr m5burner "$HOME/m5stack/bin/m5burner --ozone-platform=x11 --disable-gpu"
 end
+
+# User's binary
+fish_add_path "$HOME/.local/bin"
 
 # copy atcoder template
 abbr atc "cp $HOME/Dotfiles/Main.java ./Main.java"
