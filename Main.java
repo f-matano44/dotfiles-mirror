@@ -33,16 +33,12 @@ public final class Main {
         // 計算して
         final Boolean status = new Main().solve();
         // 判定して
-        try {
-            if (status) {
-                pw.println("Yes");
-                // pw.println("YES");
-            } else {
-                pw.println("No");
-                // pw.println("NO");
-            }
-        } catch (final NullPointerException e) {
-            // Nothing to do.
+        if (Boolean.TRUE.equals(status)) {
+            pw.println("Yes");
+            // pw.println("YES");
+        } else if (Boolean.FALSE.equals(status)) {
+            pw.println("No");
+            // pw.println("NO");
         }
         // 出力する
         pw.flush();
