@@ -1,10 +1,6 @@
 tap "domt4/autoupdate", trusted: { commands: ["autoupdate"] }
 # Codec library for encoding and decoding AV1 video streams
 brew "aom"
-# Cross-platform make
-brew "cmake"
-# Documentation for CMake
-brew "cmake-docs"
 # YAML Parser
 brew "libyaml"
 # Dependency manager for Cocoa projects
@@ -41,8 +37,6 @@ brew "libb2"
 brew "git"
 # Git extension for versioning large files
 brew "git-lfs"
-# GNU Transport Layer Security (TLS) Library
-brew "gnutls"
 # Open-source build automation tool based on the Groovy and Kotlin DSL
 brew "gradle"
 # Configurable static site generator
@@ -63,12 +57,12 @@ brew "nkf"
 brew "openblas"
 # Cryptography and SSL/TLS Toolkit
 brew "openssl@3"
-# Pinentry for GPG on Mac
-brew "pinentry-mac"
 # Cross-platform library for audio I/O
 brew "portaudio"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.12"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.13"
 # Interpreted, interactive, object-oriented programming language
