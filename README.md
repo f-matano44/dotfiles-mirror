@@ -17,7 +17,7 @@ I mainly use this repo on *nix.
 Requires GNU Stow.
 
 ```sh
-xargs stow < stow_targets.txt
+xargs stow --no-folding < stow_targets.txt
 bash setup_codium.bash
 ```
 
